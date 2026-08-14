@@ -1,0 +1,501 @@
+order_id,order_date,product_id,product_name,category,city,channel,customer_type,quantity,unit_price,discount,revenue,payment_method
+10001,2026-01-31,P006,Desk Organizer,Stationery,Chennai,Website,New,2,399,0.2,638.4,Net Banking
+10002,2026-05-27,P009,Lunch Box,Home,Kolkata,Flipkart,Returning,3,699,0.15,1782.45,Card
+10003,2026-01-01,P010,Storage Box,Home,Kolkata,Website,Returning,1,899,0.1,809.1,UPI
+10004,2026-06-25,P008,Water Bottle,Home,Mumbai,Amazon,Returning,2,599,0.05,1138.1,COD
+10005,2026-04-07,P012,Laptop Sleeve,Bags,Chennai,Amazon,New,2,999,0,1998,COD
+10006,2026-03-15,P008,Water Bottle,Home,Pune,Website,Returning,1,599,0.2,479.2,COD
+10007,2026-04-29,P007,Planner,Stationery,Delhi,Amazon,New,1,349,0.2,279.2,Net Banking
+10008,2026-05-10,P010,Storage Box,Home,Delhi,Amazon,Returning,3,899,0.15,2292.45,Net Banking
+10009,2026-05-12,P009,Lunch Box,Home,Hyderabad,Website,New,3,699,0.2,1677.6,UPI
+10010,2026-06-09,P007,Planner,Stationery,Hyderabad,Website,Returning,2,349,0.15,593.3,Net Banking
+10011,2026-05-20,P005,Notebook,Stationery,Delhi,Flipkart,Returning,2,249,0.1,448.2,Net Banking
+10012,2026-04-21,P004,Bluetooth Speaker,Electronics,Bengaluru,Website,New,1,1899,0.1,1709.1,Net Banking
+10013,2026-05-14,P008,Water Bottle,Home,Pune,Flipkart,Returning,2,599,0.05,1138.1,Net Banking
+10014,2026-05-11,P008,Water Bottle,Home,Chennai,Website,Returning,3,599,0.2,1437.6,COD
+10015,2026-04-28,P002,Mechanical Keyboard,Electronics,Pune,Amazon,New,2,2499,0.2,3998.4,Net Banking
+10016,2026-05-03,P002,Mechanical Keyboard,Electronics,Pune,Website,New,2,2499,0.15,4248.3,Net Banking
+10017,2026-02-07,P008,Water Bottle,Home,Bengaluru,Amazon,New,4,599,0,2396,Card
+10018,2026-03-05,P002,Mechanical Keyboard,Electronics,Pune,Flipkart,Returning,2,2499,0.2,3998.4,Card
+10019,2026-01-02,P006,Desk Organizer,Stationery,Kolkata,Amazon,New,2,399,0.2,638.4,Card
+10020,2026-05-02,P010,Storage Box,Home,Chennai,Flipkart,Returning,1,899,0.2,719.2,UPI
+10021,2026-04-17,P011,Backpack,Bags,Kolkata,Flipkart,Returning,1,1299,0.05,1234.05,Net Banking
+10022,2026-04-10,P003,USB-C Hub,Electronics,Mumbai,Website,New,2,1499,0.05,2848.1,Net Banking
+10023,2026-01-19,P001,Wireless Mouse,Electronics,Kolkata,Website,New,3,799,0.1,2157.3,Net Banking
+10024,2026-03-25,P011,Backpack,Bags,Bengaluru,Amazon,Returning,1,1299,0.1,1169.1,Card
+10025,2026-02-09,P010,Storage Box,Home,Delhi,Amazon,Returning,2,899,0.15,1528.3,Card
+10026,2026-06-23,P012,Laptop Sleeve,Bags,Bengaluru,Website,New,1,999,0.15,849.15,UPI
+10027,2026-06-15,P009,Lunch Box,Home,Mumbai,Flipkart,New,4,699,0,2796,Net Banking
+10028,2026-06-23,P001,Wireless Mouse,Electronics,Hyderabad,Flipkart,New,1,799,0.2,639.2,Card
+10029,2026-06-19,P003,USB-C Hub,Electronics,Delhi,Amazon,New,2,1499,0.15,2548.3,Net Banking
+10030,2026-03-20,P003,USB-C Hub,Electronics,Mumbai,Amazon,Returning,1,1499,0.1,1349.1,COD
+10031,2026-04-30,P003,USB-C Hub,Electronics,Mumbai,Website,Returning,1,1499,0.15,1274.15,UPI
+10032,2026-02-24,P004,Bluetooth Speaker,Electronics,Mumbai,Flipkart,Returning,1,1899,0,1899,Net Banking
+10033,2026-05-20,P011,Backpack,Bags,Pune,Website,Returning,1,1299,0,1299,Card
+10034,2026-01-29,P010,Storage Box,Home,Kolkata,Flipkart,New,3,899,0.2,2157.6,COD
+10035,2026-05-25,P005,Notebook,Stationery,Bengaluru,Amazon,New,2,249,0.05,473.1,Net Banking
+10036,2026-02-13,P002,Mechanical Keyboard,Electronics,Chennai,Website,New,2,2499,0.1,4498.2,COD
+10037,2026-03-12,P010,Storage Box,Home,Pune,Website,Returning,3,899,0.1,2427.3,COD
+10038,2026-01-17,P001,Wireless Mouse,Electronics,Mumbai,Website,New,2,799,0.1,1438.2,UPI
+10039,2026-03-02,P001,Wireless Mouse,Electronics,Chennai,Flipkart,Returning,1,799,0,799,COD
+10040,2026-04-27,P010,Storage Box,Home,Bengaluru,Amazon,Returning,2,899,0.2,1438.4,Card
+10041,2026-06-02,P008,Water Bottle,Home,Chennai,Amazon,Returning,2,599,0,1198,Net Banking
+10042,2026-03-16,P006,Desk Organizer,Stationery,Bengaluru,Amazon,Returning,1,399,0.15,339.15,COD
+10043,2026-02-01,P005,Notebook,Stationery,Delhi,Website,Returning,3,249,0.1,672.3,Card
+10044,2026-05-24,P001,Wireless Mouse,Electronics,Hyderabad,Flipkart,New,3,799,0,2397,UPI
+10045,2026-01-10,P003,USB-C Hub,Electronics,Chennai,Flipkart,Returning,2,1499,0.2,2398.4,UPI
+10046,2026-04-19,P010,Storage Box,Home,Mumbai,Amazon,New,1,899,0.15,764.15,Net Banking
+10047,2026-06-19,P004,Bluetooth Speaker,Electronics,Delhi,Website,Returning,3,1899,0.05,5412.15,COD
+10048,2026-02-07,P004,Bluetooth Speaker,Electronics,Delhi,Amazon,Returning,1,1899,0.1,1709.1,COD
+10049,2026-03-22,P003,USB-C Hub,Electronics,Bengaluru,Website,New,4,1499,0.2,4796.8,COD
+10050,2026-03-29,P011,Backpack,Bags,Bengaluru,Flipkart,New,2,1299,0.1,2338.2,Card
+10051,2026-05-01,P001,Wireless Mouse,Electronics,Kolkata,Website,Returning,4,799,0.2,2556.8,COD
+10052,2026-03-01,P009,Lunch Box,Home,Kolkata,Website,Returning,3,699,0.1,1887.3,COD
+10053,2026-04-28,P011,Backpack,Bags,Kolkata,Flipkart,Returning,2,1299,0.15,2208.3,Card
+10054,2026-02-10,P011,Backpack,Bags,Bengaluru,Amazon,Returning,2,1299,0.15,2208.3,UPI
+10055,2026-06-13,P003,USB-C Hub,Electronics,Delhi,Flipkart,Returning,1,1499,0.1,1349.1,Card
+10056,2026-01-26,P001,Wireless Mouse,Electronics,Pune,Flipkart,New,2,799,0.2,1278.4,Net Banking
+10057,2026-04-08,P009,Lunch Box,Home,Kolkata,Flipkart,New,4,699,0.2,2236.8,UPI
+10058,2026-01-22,P003,USB-C Hub,Electronics,Delhi,Amazon,Returning,3,1499,0.1,4047.3,UPI
+10059,2026-06-01,P011,Backpack,Bags,Pune,Amazon,Returning,3,1299,0.05,3702.15,COD
+10060,2026-02-04,P007,Planner,Stationery,Kolkata,Flipkart,Returning,1,349,0,349,Net Banking
+10061,2026-04-02,P009,Lunch Box,Home,Bengaluru,Website,Returning,1,699,0.2,559.2,Card
+10062,2026-02-11,P001,Wireless Mouse,Electronics,Chennai,Flipkart,New,3,799,0.2,1917.6,COD
+10063,2026-01-17,P006,Desk Organizer,Stationery,Hyderabad,Flipkart,New,1,399,0.2,319.2,Card
+10064,2026-01-28,P006,Desk Organizer,Stationery,Mumbai,Amazon,Returning,2,399,0,798,UPI
+10065,2026-03-31,P008,Water Bottle,Home,Delhi,Flipkart,New,4,599,0,2396,COD
+10066,2026-06-24,P008,Water Bottle,Home,Bengaluru,Website,New,4,599,0.1,2156.4,Net Banking
+10067,2026-03-21,P005,Notebook,Stationery,Hyderabad,Amazon,Returning,3,249,0.05,709.65,COD
+10068,2026-03-24,P012,Laptop Sleeve,Bags,Mumbai,Amazon,New,2,999,0.15,1698.3,Card
+10069,2026-04-29,P004,Bluetooth Speaker,Electronics,Kolkata,Amazon,Returning,3,1899,0.1,5127.3,Net Banking
+10070,2026-02-24,P003,USB-C Hub,Electronics,Chennai,Flipkart,New,2,1499,0.2,2398.4,Net Banking
+10071,2026-03-10,P006,Desk Organizer,Stationery,Pune,Amazon,Returning,3,399,0.1,1077.3,Card
+10072,2026-05-20,P011,Backpack,Bags,Hyderabad,Flipkart,New,1,1299,0.1,1169.1,COD
+10073,2026-03-17,P010,Storage Box,Home,Mumbai,Website,Returning,2,899,0.15,1528.3,Net Banking
+10074,2026-03-28,P002,Mechanical Keyboard,Electronics,Chennai,Flipkart,New,2,2499,0.15,4248.3,Net Banking
+10075,2026-04-01,P011,Backpack,Bags,Chennai,Website,New,1,1299,0.15,1104.15,COD
+10076,2026-05-24,P012,Laptop Sleeve,Bags,Delhi,Flipkart,Returning,1,999,0.1,899.1,Net Banking
+10077,2026-05-04,P006,Desk Organizer,Stationery,Chennai,Website,Returning,1,399,0.05,379.05,COD
+10078,2026-01-05,P004,Bluetooth Speaker,Electronics,Pune,Flipkart,Returning,3,1899,0.2,4557.6,UPI
+10079,2026-05-23,P012,Laptop Sleeve,Bags,Bengaluru,Website,Returning,1,999,0,999,Card
+10080,2026-04-29,P004,Bluetooth Speaker,Electronics,Chennai,Amazon,New,2,1899,0.05,3608.1,Net Banking
+10081,2026-05-14,P011,Backpack,Bags,Bengaluru,Website,Returning,2,1299,0.05,2468.1,Net Banking
+10082,2026-01-12,P003,USB-C Hub,Electronics,Hyderabad,Amazon,Returning,2,1499,0.2,2398.4,COD
+10083,2026-03-30,P006,Desk Organizer,Stationery,Mumbai,Amazon,Returning,2,399,0.1,718.2,UPI
+10084,2026-06-14,P008,Water Bottle,Home,Kolkata,Amazon,Returning,1,599,0.15,509.15,Net Banking
+10085,2026-02-20,P006,Desk Organizer,Stationery,Pune,Website,New,1,399,0.15,339.15,Net Banking
+10086,2026-01-17,P012,Laptop Sleeve,Bags,Chennai,Flipkart,Returning,3,999,0.2,2397.6,Net Banking
+10087,2026-06-07,P002,Mechanical Keyboard,Electronics,Delhi,Amazon,Returning,3,2499,0.2,5997.6,COD
+10088,2026-06-19,P006,Desk Organizer,Stationery,Delhi,Website,Returning,2,399,0,798,Net Banking
+10089,2026-06-11,P002,Mechanical Keyboard,Electronics,Bengaluru,Amazon,New,4,2499,0.05,9496.2,Card
+10090,2026-04-20,P009,Lunch Box,Home,Delhi,Website,Returning,3,699,0.05,1992.15,Net Banking
+10091,2026-02-04,P009,Lunch Box,Home,Pune,Flipkart,Returning,2,699,0.1,1258.2,Card
+10092,2026-02-08,P010,Storage Box,Home,Chennai,Website,New,2,899,0.05,1708.1,UPI
+10093,2026-06-20,P001,Wireless Mouse,Electronics,Kolkata,Website,New,1,799,0.1,719.1,COD
+10094,2026-05-19,P012,Laptop Sleeve,Bags,Hyderabad,Website,New,2,999,0.15,1698.3,Card
+10095,2026-06-24,P003,USB-C Hub,Electronics,Mumbai,Flipkart,New,2,1499,0.2,2398.4,COD
+10096,2026-02-26,P009,Lunch Box,Home,Bengaluru,Amazon,Returning,2,699,0.2,1118.4,Card
+10097,2026-03-25,P003,USB-C Hub,Electronics,Mumbai,Website,New,3,1499,0,4497,UPI
+10098,2026-04-01,P010,Storage Box,Home,Pune,Website,New,3,899,0.1,2427.3,Card
+10099,2026-01-24,P007,Planner,Stationery,Kolkata,Website,New,2,349,0.05,663.1,Card
+10100,2026-06-19,P008,Water Bottle,Home,Delhi,Amazon,Returning,1,599,0.05,569.05,Net Banking
+10101,2026-04-03,P012,Laptop Sleeve,Bags,Chennai,Flipkart,Returning,1,999,0.1,899.1,Net Banking
+10102,2026-01-24,P004,Bluetooth Speaker,Electronics,Kolkata,Website,Returning,3,1899,0,5697,Card
+10103,2026-01-30,P003,USB-C Hub,Electronics,Hyderabad,Amazon,New,1,1499,0.15,1274.15,Card
+10104,2026-06-15,P011,Backpack,Bags,Chennai,Amazon,Returning,3,1299,0.1,3507.3,UPI
+10105,2026-05-03,P009,Lunch Box,Home,Kolkata,Amazon,Returning,2,699,0.1,1258.2,Card
+10106,2026-01-28,P003,USB-C Hub,Electronics,Mumbai,Amazon,New,2,1499,0.1,2698.2,COD
+10107,2026-03-07,P011,Backpack,Bags,Pune,Flipkart,New,1,1299,0.15,1104.15,COD
+10108,2026-03-17,P001,Wireless Mouse,Electronics,Bengaluru,Flipkart,Returning,1,799,0,799,UPI
+10109,2026-04-09,P011,Backpack,Bags,Delhi,Amazon,New,3,1299,0.15,3312.45,Card
+10110,2026-03-23,P003,USB-C Hub,Electronics,Bengaluru,Website,Returning,1,1499,0.15,1274.15,UPI
+10111,2026-01-12,P012,Laptop Sleeve,Bags,Delhi,Website,Returning,4,999,0.2,3196.8,Card
+10112,2026-03-20,P008,Water Bottle,Home,Chennai,Website,Returning,1,599,0.15,509.15,Card
+10113,2026-05-12,P006,Desk Organizer,Stationery,Hyderabad,Flipkart,New,2,399,0.15,678.3,Net Banking
+10114,2026-02-18,P002,Mechanical Keyboard,Electronics,Mumbai,Amazon,New,2,2499,0.2,3998.4,Net Banking
+10115,2026-02-25,P007,Planner,Stationery,Mumbai,Website,Returning,3,349,0.2,837.6,Card
+10116,2026-05-14,P006,Desk Organizer,Stationery,Kolkata,Flipkart,New,1,399,0.15,339.15,COD
+10117,2026-06-04,P009,Lunch Box,Home,Bengaluru,Flipkart,Returning,1,699,0.2,559.2,Card
+10118,2026-05-31,P002,Mechanical Keyboard,Electronics,Mumbai,Website,New,2,2499,0.15,4248.3,Net Banking
+10119,2026-04-13,P001,Wireless Mouse,Electronics,Pune,Website,Returning,1,799,0,799,COD
+10120,2026-01-22,P005,Notebook,Stationery,Hyderabad,Flipkart,New,1,249,0,249,Net Banking
+10121,2026-05-21,P011,Backpack,Bags,Kolkata,Flipkart,New,1,1299,0.15,1104.15,Card
+10122,2026-06-16,P011,Backpack,Bags,Pune,Website,New,4,1299,0,5196,UPI
+10123,2026-03-13,P004,Bluetooth Speaker,Electronics,Chennai,Website,Returning,1,1899,0.2,1519.2,COD
+10124,2026-01-19,P012,Laptop Sleeve,Bags,Delhi,Flipkart,New,3,999,0.05,2847.15,Net Banking
+10125,2026-01-14,P009,Lunch Box,Home,Mumbai,Amazon,New,2,699,0.2,1118.4,Card
+10126,2026-01-09,P001,Wireless Mouse,Electronics,Bengaluru,Amazon,New,2,799,0.2,1278.4,Card
+10127,2026-03-02,P003,USB-C Hub,Electronics,Kolkata,Amazon,Returning,2,1499,0.2,2398.4,COD
+10128,2026-06-15,P011,Backpack,Bags,Bengaluru,Amazon,New,1,1299,0,1299,Card
+10129,2026-05-26,P009,Lunch Box,Home,Kolkata,Flipkart,New,3,699,0.15,1782.45,COD
+10130,2026-02-14,P008,Water Bottle,Home,Bengaluru,Amazon,New,2,599,0.05,1138.1,Net Banking
+10131,2026-06-11,P007,Planner,Stationery,Delhi,Amazon,New,2,349,0.1,628.2,UPI
+10132,2026-06-16,P005,Notebook,Stationery,Hyderabad,Amazon,New,1,249,0.15,211.65,COD
+10133,2026-05-17,P001,Wireless Mouse,Electronics,Chennai,Website,Returning,4,799,0.1,2876.4,UPI
+10134,2026-03-04,P011,Backpack,Bags,Delhi,Flipkart,Returning,2,1299,0.05,2468.1,UPI
+10135,2026-01-18,P003,USB-C Hub,Electronics,Pune,Website,Returning,1,1499,0.2,1199.2,COD
+10136,2026-01-06,P008,Water Bottle,Home,Mumbai,Flipkart,New,2,599,0.05,1138.1,Net Banking
+10137,2026-05-31,P002,Mechanical Keyboard,Electronics,Mumbai,Website,Returning,1,2499,0.1,2249.1,COD
+10138,2026-04-23,P008,Water Bottle,Home,Pune,Amazon,Returning,3,599,0.1,1617.3,Net Banking
+10139,2026-03-17,P006,Desk Organizer,Stationery,Delhi,Flipkart,New,3,399,0,1197,Card
+10140,2026-02-24,P012,Laptop Sleeve,Bags,Hyderabad,Flipkart,Returning,1,999,0.15,849.15,Card
+10141,2026-01-26,P004,Bluetooth Speaker,Electronics,Pune,Flipkart,Returning,2,1899,0.2,3038.4,Card
+10142,2026-06-07,P009,Lunch Box,Home,Delhi,Amazon,Returning,1,699,0.2,559.2,COD
+10143,2026-04-26,P004,Bluetooth Speaker,Electronics,Bengaluru,Flipkart,New,1,1899,0.1,1709.1,COD
+10144,2026-02-13,P007,Planner,Stationery,Mumbai,Amazon,Returning,2,349,0.05,663.1,UPI
+10145,2026-06-06,P005,Notebook,Stationery,Delhi,Amazon,Returning,3,249,0.2,597.6,Net Banking
+10146,2026-02-27,P012,Laptop Sleeve,Bags,Kolkata,Flipkart,Returning,2,999,0.2,1598.4,COD
+10147,2026-03-31,P007,Planner,Stationery,Mumbai,Flipkart,Returning,2,349,0,698,Net Banking
+10148,2026-06-09,P006,Desk Organizer,Stationery,Delhi,Flipkart,Returning,3,399,0.05,1137.15,COD
+10149,2026-01-08,P002,Mechanical Keyboard,Electronics,Mumbai,Flipkart,Returning,1,2499,0.05,2374.05,Net Banking
+10150,2026-02-10,P007,Planner,Stationery,Bengaluru,Flipkart,New,2,349,0.1,628.2,UPI
+10151,2026-01-30,P004,Bluetooth Speaker,Electronics,Delhi,Amazon,New,2,1899,0.15,3228.3,Net Banking
+10152,2026-03-02,P006,Desk Organizer,Stationery,Bengaluru,Website,Returning,1,399,0,399,Card
+10153,2026-04-28,P011,Backpack,Bags,Kolkata,Website,Returning,2,1299,0,2598,COD
+10154,2026-06-02,P003,USB-C Hub,Electronics,Hyderabad,Website,Returning,1,1499,0.1,1349.1,Net Banking
+10155,2026-01-26,P009,Lunch Box,Home,Kolkata,Website,New,3,699,0.15,1782.45,UPI
+10156,2026-06-25,P008,Water Bottle,Home,Mumbai,Amazon,New,2,599,0,1198,Net Banking
+10157,2026-05-02,P006,Desk Organizer,Stationery,Mumbai,Website,Returning,3,399,0,1197,UPI
+10158,2026-03-07,P012,Laptop Sleeve,Bags,Mumbai,Website,Returning,2,999,0.05,1898.1,Card
+10159,2026-01-03,P003,USB-C Hub,Electronics,Pune,Amazon,New,2,1499,0.1,2698.2,Card
+10160,2026-04-04,P002,Mechanical Keyboard,Electronics,Delhi,Flipkart,Returning,2,2499,0,4998,COD
+10161,2026-04-20,P010,Storage Box,Home,Hyderabad,Flipkart,New,3,899,0.1,2427.3,Net Banking
+10162,2026-03-06,P001,Wireless Mouse,Electronics,Delhi,Amazon,Returning,2,799,0.1,1438.2,Net Banking
+10163,2026-03-08,P004,Bluetooth Speaker,Electronics,Mumbai,Website,Returning,3,1899,0.2,4557.6,COD
+10164,2026-03-09,P005,Notebook,Stationery,Hyderabad,Website,New,1,249,0.2,199.2,COD
+10165,2026-06-28,P006,Desk Organizer,Stationery,Chennai,Amazon,Returning,3,399,0,1197,Net Banking
+10166,2026-06-06,P008,Water Bottle,Home,Pune,Amazon,Returning,2,599,0,1198,COD
+10167,2026-05-26,P007,Planner,Stationery,Mumbai,Flipkart,Returning,2,349,0.1,628.2,COD
+10168,2026-05-03,P001,Wireless Mouse,Electronics,Bengaluru,Flipkart,New,2,799,0.15,1358.3,COD
+10169,2026-05-19,P009,Lunch Box,Home,Kolkata,Amazon,Returning,3,699,0,2097,COD
+10170,2026-04-09,P005,Notebook,Stationery,Bengaluru,Website,New,4,249,0.1,896.4,UPI
+10171,2026-01-20,P004,Bluetooth Speaker,Electronics,Kolkata,Flipkart,Returning,1,1899,0.1,1709.1,UPI
+10172,2026-06-23,P010,Storage Box,Home,Bengaluru,Amazon,New,2,899,0.2,1438.4,UPI
+10173,2026-04-18,P004,Bluetooth Speaker,Electronics,Bengaluru,Website,Returning,1,1899,0,1899,UPI
+10174,2026-02-05,P008,Water Bottle,Home,Chennai,Website,Returning,4,599,0.2,1916.8,Net Banking
+10175,2026-04-05,P009,Lunch Box,Home,Hyderabad,Website,Returning,2,699,0.15,1188.3,COD
+10176,2026-02-08,P005,Notebook,Stationery,Hyderabad,Flipkart,Returning,2,249,0.2,398.4,UPI
+10177,2026-01-18,P008,Water Bottle,Home,Kolkata,Amazon,Returning,4,599,0.15,2036.6,Card
+10178,2026-01-01,P005,Notebook,Stationery,Kolkata,Website,Returning,3,249,0,747,Card
+10179,2026-03-11,P012,Laptop Sleeve,Bags,Hyderabad,Website,Returning,2,999,0.2,1598.4,Card
+10180,2026-06-26,P005,Notebook,Stationery,Hyderabad,Amazon,Returning,1,249,0,249,UPI
+10181,2026-04-03,P007,Planner,Stationery,Pune,Flipkart,New,4,349,0,1396,COD
+10182,2026-05-22,P004,Bluetooth Speaker,Electronics,Bengaluru,Amazon,New,1,1899,0.1,1709.1,UPI
+10183,2026-06-26,P004,Bluetooth Speaker,Electronics,Kolkata,Website,New,2,1899,0.1,3418.2,Card
+10184,2026-02-19,P009,Lunch Box,Home,Mumbai,Amazon,Returning,1,699,0,699,COD
+10185,2026-02-18,P004,Bluetooth Speaker,Electronics,Mumbai,Website,New,3,1899,0.1,5127.3,COD
+10186,2026-05-17,P001,Wireless Mouse,Electronics,Kolkata,Website,Returning,5,799,0.1,3595.5,Net Banking
+10187,2026-06-12,P001,Wireless Mouse,Electronics,Pune,Amazon,Returning,4,799,0.05,3036.2,UPI
+10188,2026-02-23,P005,Notebook,Stationery,Bengaluru,Amazon,Returning,1,249,0.15,211.65,COD
+10189,2026-03-18,P003,USB-C Hub,Electronics,Bengaluru,Amazon,Returning,4,1499,0,5996,UPI
+10190,2026-02-21,P011,Backpack,Bags,Bengaluru,Website,Returning,1,1299,0.2,1039.2,Card
+10191,2026-01-08,P011,Backpack,Bags,Pune,Amazon,Returning,3,1299,0,3897,COD
+10192,2026-05-19,P012,Laptop Sleeve,Bags,Pune,Flipkart,Returning,2,999,0,1998,Net Banking
+10193,2026-06-26,P007,Planner,Stationery,Kolkata,Amazon,New,1,349,0.1,314.1,COD
+10194,2026-05-23,P011,Backpack,Bags,Delhi,Website,New,2,1299,0.15,2208.3,Net Banking
+10195,2026-04-30,P011,Backpack,Bags,Bengaluru,Amazon,New,1,1299,0.2,1039.2,Net Banking
+10196,2026-04-14,P002,Mechanical Keyboard,Electronics,Bengaluru,Amazon,New,3,2499,0.1,6747.3,Card
+10197,2026-04-19,P004,Bluetooth Speaker,Electronics,Hyderabad,Amazon,New,2,1899,0.1,3418.2,UPI
+10198,2026-01-10,P012,Laptop Sleeve,Bags,Pune,Website,Returning,4,999,0.15,3396.6,Card
+10199,2026-02-20,P012,Laptop Sleeve,Bags,Pune,Amazon,Returning,2,999,0.05,1898.1,Net Banking
+10200,2026-04-22,P009,Lunch Box,Home,Mumbai,Amazon,Returning,2,699,0,1398,Card
+10201,2026-06-05,P009,Lunch Box,Home,Kolkata,Flipkart,Returning,3,699,0.2,1677.6,COD
+10202,2026-03-23,P012,Laptop Sleeve,Bags,Delhi,Website,New,1,999,0.1,899.1,COD
+10203,2026-02-17,P002,Mechanical Keyboard,Electronics,Chennai,Website,Returning,2,2499,0.05,4748.1,Net Banking
+10204,2026-04-30,P008,Water Bottle,Home,Kolkata,Flipkart,Returning,1,599,0.1,539.1,UPI
+10205,2026-06-11,P001,Wireless Mouse,Electronics,Pune,Flipkart,New,1,799,0.15,679.15,Net Banking
+10206,2026-05-15,P009,Lunch Box,Home,Mumbai,Website,New,2,699,0.1,1258.2,COD
+10207,2026-01-31,P012,Laptop Sleeve,Bags,Hyderabad,Amazon,Returning,1,999,0.05,949.05,Card
+10208,2026-03-09,P010,Storage Box,Home,Chennai,Amazon,New,2,899,0,1798,COD
+10209,2026-05-04,P005,Notebook,Stationery,Kolkata,Flipkart,New,2,249,0.2,398.4,Card
+10210,2026-03-10,P005,Notebook,Stationery,Mumbai,Website,Returning,2,249,0.05,473.1,Net Banking
+10211,2026-05-24,P012,Laptop Sleeve,Bags,Bengaluru,Website,New,1,999,0.2,799.2,UPI
+10212,2026-01-11,P011,Backpack,Bags,Bengaluru,Website,Returning,1,1299,0.05,1234.05,UPI
+10213,2026-01-05,P010,Storage Box,Home,Kolkata,Website,New,4,899,0.15,3056.6,Card
+10214,2026-05-07,P004,Bluetooth Speaker,Electronics,Pune,Amazon,New,4,1899,0,7596,Card
+10215,2026-01-10,P005,Notebook,Stationery,Mumbai,Amazon,New,2,249,0.2,398.4,Net Banking
+10216,2026-04-13,P002,Mechanical Keyboard,Electronics,Mumbai,Website,Returning,3,2499,0.1,6747.3,UPI
+10217,2026-01-21,P001,Wireless Mouse,Electronics,Delhi,Website,New,1,799,0.05,759.05,UPI
+10218,2026-03-20,P001,Wireless Mouse,Electronics,Bengaluru,Amazon,New,2,799,0,1598,Net Banking
+10219,2026-02-20,P008,Water Bottle,Home,Mumbai,Website,Returning,4,599,0.15,2036.6,COD
+10220,2026-02-15,P010,Storage Box,Home,Bengaluru,Website,Returning,1,899,0,899,Net Banking
+10221,2026-01-11,P009,Lunch Box,Home,Kolkata,Flipkart,Returning,3,699,0.05,1992.15,Net Banking
+10222,2026-01-06,P006,Desk Organizer,Stationery,Chennai,Website,New,3,399,0.2,957.6,Card
+10223,2026-06-02,P009,Lunch Box,Home,Hyderabad,Amazon,New,1,699,0.05,664.05,Card
+10224,2026-05-05,P011,Backpack,Bags,Mumbai,Website,Returning,3,1299,0.2,3117.6,UPI
+10225,2026-02-04,P010,Storage Box,Home,Delhi,Website,Returning,3,899,0.2,2157.6,Net Banking
+10226,2026-01-06,P011,Backpack,Bags,Pune,Amazon,Returning,2,1299,0.1,2338.2,UPI
+10227,2026-04-19,P007,Planner,Stationery,Kolkata,Amazon,New,4,349,0.05,1326.2,Net Banking
+10228,2026-05-08,P007,Planner,Stationery,Hyderabad,Amazon,Returning,3,349,0.2,837.6,Card
+10229,2026-03-07,P009,Lunch Box,Home,Pune,Website,Returning,3,699,0.05,1992.15,Card
+10230,2026-04-07,P005,Notebook,Stationery,Mumbai,Website,New,1,249,0.15,211.65,UPI
+10231,2026-06-18,P010,Storage Box,Home,Bengaluru,Flipkart,New,3,899,0.05,2562.15,COD
+10232,2026-02-09,P011,Backpack,Bags,Hyderabad,Amazon,New,1,1299,0.1,1169.1,Card
+10233,2026-04-30,P012,Laptop Sleeve,Bags,Chennai,Flipkart,Returning,4,999,0.2,3196.8,UPI
+10234,2026-04-08,P001,Wireless Mouse,Electronics,Delhi,Flipkart,Returning,3,799,0,2397,UPI
+10235,2026-03-18,P002,Mechanical Keyboard,Electronics,Delhi,Website,New,1,2499,0.15,2124.15,Card
+10236,2026-03-01,P012,Laptop Sleeve,Bags,Kolkata,Website,Returning,2,999,0.1,1798.2,COD
+10237,2026-04-22,P012,Laptop Sleeve,Bags,Delhi,Website,Returning,4,999,0.15,3396.6,Net Banking
+10238,2026-06-27,P001,Wireless Mouse,Electronics,Bengaluru,Flipkart,Returning,2,799,0.05,1518.1,UPI
+10239,2026-02-14,P002,Mechanical Keyboard,Electronics,Mumbai,Website,Returning,1,2499,0.1,2249.1,UPI
+10240,2026-01-06,P003,USB-C Hub,Electronics,Mumbai,Flipkart,Returning,1,1499,0.2,1199.2,COD
+10241,2026-02-22,P005,Notebook,Stationery,Pune,Amazon,Returning,1,249,0.15,211.65,COD
+10242,2026-01-09,P002,Mechanical Keyboard,Electronics,Bengaluru,Website,New,1,2499,0.1,2249.1,Net Banking
+10243,2026-02-19,P012,Laptop Sleeve,Bags,Chennai,Flipkart,Returning,2,999,0,1998,UPI
+10244,2026-06-15,P002,Mechanical Keyboard,Electronics,Hyderabad,Website,Returning,1,2499,0.1,2249.1,UPI
+10245,2026-04-17,P006,Desk Organizer,Stationery,Delhi,Flipkart,Returning,2,399,0,798,UPI
+10246,2026-01-27,P006,Desk Organizer,Stationery,Mumbai,Website,New,1,399,0,399,Card
+10247,2026-06-10,P001,Wireless Mouse,Electronics,Bengaluru,Website,New,1,799,0.1,719.1,COD
+10248,2026-02-10,P001,Wireless Mouse,Electronics,Bengaluru,Amazon,New,2,799,0,1598,COD
+10249,2026-01-30,P009,Lunch Box,Home,Bengaluru,Flipkart,New,5,699,0.1,3145.5,Card
+10250,2026-02-24,P009,Lunch Box,Home,Kolkata,Website,Returning,2,699,0,1398,Card
+10251,2026-01-30,P012,Laptop Sleeve,Bags,Hyderabad,Flipkart,Returning,1,999,0.05,949.05,Card
+10252,2026-05-06,P009,Lunch Box,Home,Bengaluru,Amazon,New,2,699,0.15,1188.3,COD
+10253,2026-03-20,P003,USB-C Hub,Electronics,Delhi,Flipkart,Returning,1,1499,0.15,1274.15,COD
+10254,2026-06-23,P003,USB-C Hub,Electronics,Mumbai,Amazon,New,1,1499,0.15,1274.15,Card
+10255,2026-06-07,P011,Backpack,Bags,Pune,Flipkart,Returning,3,1299,0.1,3507.3,Net Banking
+10256,2026-04-13,P001,Wireless Mouse,Electronics,Bengaluru,Website,New,1,799,0.15,679.15,Net Banking
+10257,2026-01-14,P011,Backpack,Bags,Pune,Flipkart,Returning,2,1299,0,2598,COD
+10258,2026-04-27,P001,Wireless Mouse,Electronics,Pune,Amazon,Returning,2,799,0,1598,Card
+10259,2026-02-28,P004,Bluetooth Speaker,Electronics,Hyderabad,Amazon,Returning,2,1899,0.2,3038.4,Net Banking
+10260,2026-01-28,P001,Wireless Mouse,Electronics,Mumbai,Amazon,Returning,2,799,0.2,1278.4,COD
+10261,2026-04-13,P010,Storage Box,Home,Hyderabad,Amazon,New,1,899,0,899,UPI
+10262,2026-03-22,P007,Planner,Stationery,Kolkata,Amazon,Returning,2,349,0.05,663.1,UPI
+10263,2026-05-03,P006,Desk Organizer,Stationery,Mumbai,Amazon,New,2,399,0.2,638.4,Net Banking
+10264,2026-03-19,P009,Lunch Box,Home,Delhi,Website,New,1,699,0.2,559.2,Card
+10265,2026-05-27,P007,Planner,Stationery,Bengaluru,Flipkart,Returning,1,349,0.05,331.55,Net Banking
+10266,2026-05-27,P006,Desk Organizer,Stationery,Mumbai,Website,New,1,399,0.2,319.2,UPI
+10267,2026-01-07,P010,Storage Box,Home,Mumbai,Flipkart,New,2,899,0.15,1528.3,UPI
+10268,2026-02-15,P009,Lunch Box,Home,Kolkata,Website,Returning,3,699,0.05,1992.15,UPI
+10269,2026-01-23,P011,Backpack,Bags,Delhi,Website,Returning,4,1299,0.15,4416.6,COD
+10270,2026-02-17,P008,Water Bottle,Home,Chennai,Amazon,New,2,599,0,1198,COD
+10271,2026-03-10,P004,Bluetooth Speaker,Electronics,Kolkata,Amazon,Returning,1,1899,0.15,1614.15,Net Banking
+10272,2026-04-09,P005,Notebook,Stationery,Bengaluru,Amazon,Returning,1,249,0.05,236.55,Net Banking
+10273,2026-04-25,P010,Storage Box,Home,Bengaluru,Flipkart,Returning,1,899,0.1,809.1,Card
+10274,2026-03-16,P005,Notebook,Stationery,Chennai,Amazon,Returning,2,249,0.2,398.4,Card
+10275,2026-06-14,P006,Desk Organizer,Stationery,Delhi,Flipkart,New,3,399,0,1197,Card
+10276,2026-02-25,P003,USB-C Hub,Electronics,Chennai,Amazon,Returning,1,1499,0.15,1274.15,Card
+10277,2026-02-12,P008,Water Bottle,Home,Delhi,Website,New,3,599,0.05,1707.15,Card
+10278,2026-05-25,P005,Notebook,Stationery,Bengaluru,Amazon,New,3,249,0.15,634.95,Card
+10279,2026-06-13,P012,Laptop Sleeve,Bags,Hyderabad,Flipkart,New,3,999,0.1,2697.3,UPI
+10280,2026-05-06,P005,Notebook,Stationery,Pune,Amazon,New,1,249,0.15,211.65,Net Banking
+10281,2026-01-25,P008,Water Bottle,Home,Pune,Amazon,New,2,599,0.05,1138.1,Net Banking
+10282,2026-01-09,P012,Laptop Sleeve,Bags,Pune,Website,New,2,999,0.1,1798.2,UPI
+10283,2026-03-16,P006,Desk Organizer,Stationery,Mumbai,Website,Returning,2,399,0.1,718.2,COD
+10284,2026-06-12,P009,Lunch Box,Home,Bengaluru,Amazon,Returning,1,699,0,699,COD
+10285,2026-01-30,P005,Notebook,Stationery,Bengaluru,Website,New,2,249,0,498,UPI
+10286,2026-04-06,P007,Planner,Stationery,Delhi,Flipkart,New,1,349,0,349,Net Banking
+10287,2026-05-11,P012,Laptop Sleeve,Bags,Pune,Flipkart,Returning,4,999,0.2,3196.8,UPI
+10288,2026-01-04,P002,Mechanical Keyboard,Electronics,Chennai,Amazon,Returning,1,2499,0.2,1999.2,COD
+10289,2026-03-21,P007,Planner,Stationery,Pune,Amazon,Returning,1,349,0,349,Card
+10290,2026-06-08,P011,Backpack,Bags,Bengaluru,Flipkart,New,2,1299,0,2598,COD
+10291,2026-03-16,P010,Storage Box,Home,Kolkata,Flipkart,New,3,899,0,2697,UPI
+10292,2026-05-21,P011,Backpack,Bags,Pune,Flipkart,Returning,2,1299,0,2598,Card
+10293,2026-01-20,P005,Notebook,Stationery,Chennai,Website,New,1,249,0.15,211.65,Net Banking
+10294,2026-06-15,P010,Storage Box,Home,Pune,Website,Returning,3,899,0.2,2157.6,COD
+10295,2026-03-15,P003,USB-C Hub,Electronics,Pune,Flipkart,New,1,1499,0.1,1349.1,COD
+10296,2026-05-30,P005,Notebook,Stationery,Bengaluru,Flipkart,Returning,5,249,0.2,996.0,COD
+10297,2026-04-04,P009,Lunch Box,Home,Chennai,Website,Returning,3,699,0.15,1782.45,Card
+10298,2026-05-17,P005,Notebook,Stationery,Bengaluru,Flipkart,Returning,1,249,0.15,211.65,Card
+10299,2026-03-08,P001,Wireless Mouse,Electronics,Bengaluru,Website,Returning,2,799,0.15,1358.3,Net Banking
+10300,2026-04-03,P001,Wireless Mouse,Electronics,Hyderabad,Amazon,Returning,2,799,0.1,1438.2,UPI
+10301,2026-06-15,P005,Notebook,Stationery,Bengaluru,Amazon,New,2,249,0.05,473.1,COD
+10302,2026-02-26,P012,Laptop Sleeve,Bags,Mumbai,Amazon,Returning,1,999,0.1,899.1,Net Banking
+10303,2026-02-19,P011,Backpack,Bags,Delhi,Flipkart,Returning,3,1299,0.2,3117.6,UPI
+10304,2026-05-18,P001,Wireless Mouse,Electronics,Bengaluru,Flipkart,Returning,1,799,0.1,719.1,UPI
+10305,2026-03-01,P011,Backpack,Bags,Bengaluru,Amazon,Returning,5,1299,0.1,5845.5,Net Banking
+10306,2026-02-28,P002,Mechanical Keyboard,Electronics,Kolkata,Flipkart,Returning,4,2499,0.05,9496.2,COD
+10307,2026-04-14,P002,Mechanical Keyboard,Electronics,Kolkata,Amazon,Returning,2,2499,0.15,4248.3,Net Banking
+10308,2026-05-17,P002,Mechanical Keyboard,Electronics,Chennai,Amazon,Returning,4,2499,0.05,9496.2,Net Banking
+10309,2026-03-17,P002,Mechanical Keyboard,Electronics,Bengaluru,Website,Returning,1,2499,0.05,2374.05,COD
+10310,2026-02-02,P011,Backpack,Bags,Bengaluru,Website,Returning,5,1299,0.2,5196.0,Net Banking
+10311,2026-06-07,P011,Backpack,Bags,Kolkata,Amazon,Returning,2,1299,0,2598,Net Banking
+10312,2026-05-11,P005,Notebook,Stationery,Mumbai,Flipkart,New,2,249,0.2,398.4,Net Banking
+10313,2026-06-02,P008,Water Bottle,Home,Pune,Amazon,Returning,2,599,0.1,1078.2,Net Banking
+10314,2026-04-20,P001,Wireless Mouse,Electronics,Kolkata,Amazon,New,3,799,0.1,2157.3,Net Banking
+10315,2026-05-06,P001,Wireless Mouse,Electronics,Delhi,Amazon,New,2,799,0.15,1358.3,UPI
+10316,2026-04-11,P003,USB-C Hub,Electronics,Delhi,Amazon,New,1,1499,0.1,1349.1,Net Banking
+10317,2026-04-26,P005,Notebook,Stationery,Mumbai,Flipkart,Returning,2,249,0.05,473.1,UPI
+10318,2026-02-21,P003,USB-C Hub,Electronics,Bengaluru,Amazon,New,1,1499,0.2,1199.2,Card
+10319,2026-06-07,P001,Wireless Mouse,Electronics,Mumbai,Amazon,New,1,799,0.1,719.1,COD
+10320,2026-05-16,P001,Wireless Mouse,Electronics,Mumbai,Flipkart,Returning,2,799,0.15,1358.3,COD
+10321,2026-04-01,P008,Water Bottle,Home,Bengaluru,Amazon,New,2,599,0,1198,Card
+10322,2026-05-16,P004,Bluetooth Speaker,Electronics,Mumbai,Amazon,Returning,1,1899,0,1899,UPI
+10323,2026-03-12,P004,Bluetooth Speaker,Electronics,Bengaluru,Amazon,New,1,1899,0,1899,Net Banking
+10324,2026-06-12,P009,Lunch Box,Home,Mumbai,Amazon,Returning,2,699,0.15,1188.3,Net Banking
+10325,2026-01-20,P005,Notebook,Stationery,Hyderabad,Website,New,4,249,0.05,946.2,Card
+10326,2026-03-11,P006,Desk Organizer,Stationery,Mumbai,Amazon,New,1,399,0.2,319.2,Card
+10327,2026-02-14,P012,Laptop Sleeve,Bags,Kolkata,Website,Returning,2,999,0.1,1798.2,Card
+10328,2026-01-11,P010,Storage Box,Home,Hyderabad,Flipkart,New,3,899,0.1,2427.3,COD
+10329,2026-02-22,P002,Mechanical Keyboard,Electronics,Hyderabad,Amazon,New,4,2499,0.05,9496.2,Card
+10330,2026-05-11,P002,Mechanical Keyboard,Electronics,Pune,Amazon,Returning,2,2499,0.2,3998.4,COD
+10331,2026-01-19,P006,Desk Organizer,Stationery,Mumbai,Website,Returning,4,399,0.15,1356.6,UPI
+10332,2026-02-04,P006,Desk Organizer,Stationery,Bengaluru,Flipkart,Returning,2,399,0.05,758.1,Card
+10333,2026-04-12,P006,Desk Organizer,Stationery,Kolkata,Flipkart,Returning,3,399,0,1197,Card
+10334,2026-04-11,P010,Storage Box,Home,Delhi,Website,Returning,5,899,0.1,4045.5,UPI
+10335,2026-02-15,P008,Water Bottle,Home,Chennai,Amazon,New,3,599,0,1797,Net Banking
+10336,2026-04-01,P012,Laptop Sleeve,Bags,Bengaluru,Amazon,Returning,2,999,0.15,1698.3,UPI
+10337,2026-06-11,P009,Lunch Box,Home,Kolkata,Flipkart,New,1,699,0,699,Net Banking
+10338,2026-01-18,P005,Notebook,Stationery,Kolkata,Amazon,Returning,3,249,0.1,672.3,Net Banking
+10339,2026-02-15,P012,Laptop Sleeve,Bags,Delhi,Flipkart,New,1,999,0.1,899.1,UPI
+10340,2026-02-13,P003,USB-C Hub,Electronics,Pune,Flipkart,New,2,1499,0.1,2698.2,Card
+10341,2026-02-26,P004,Bluetooth Speaker,Electronics,Hyderabad,Website,Returning,2,1899,0.1,3418.2,UPI
+10342,2026-06-27,P007,Planner,Stationery,Hyderabad,Website,Returning,1,349,0.2,279.2,COD
+10343,2026-03-25,P004,Bluetooth Speaker,Electronics,Delhi,Website,Returning,3,1899,0.1,5127.3,COD
+10344,2026-05-08,P005,Notebook,Stationery,Bengaluru,Flipkart,Returning,1,249,0.1,224.1,COD
+10345,2026-06-08,P011,Backpack,Bags,Kolkata,Website,New,1,1299,0.2,1039.2,Net Banking
+10346,2026-01-12,P012,Laptop Sleeve,Bags,Bengaluru,Flipkart,New,1,999,0.15,849.15,Net Banking
+10347,2026-02-24,P001,Wireless Mouse,Electronics,Pune,Website,Returning,2,799,0.15,1358.3,UPI
+10348,2026-03-22,P008,Water Bottle,Home,Bengaluru,Amazon,New,2,599,0.15,1018.3,Card
+10349,2026-06-19,P008,Water Bottle,Home,Pune,Website,New,2,599,0.05,1138.1,COD
+10350,2026-05-02,P006,Desk Organizer,Stationery,Bengaluru,Flipkart,Returning,2,399,0.15,678.3,Card
+10351,2026-01-07,P009,Lunch Box,Home,Delhi,Amazon,New,1,699,0,699,Net Banking
+10352,2026-04-30,P004,Bluetooth Speaker,Electronics,Kolkata,Amazon,Returning,1,1899,0.1,1709.1,Card
+10353,2026-05-07,P005,Notebook,Stationery,Chennai,Flipkart,New,4,249,0.15,846.6,COD
+10354,2026-02-22,P002,Mechanical Keyboard,Electronics,Mumbai,Website,Returning,1,2499,0,2499,UPI
+10355,2026-03-12,P011,Backpack,Bags,Pune,Website,Returning,2,1299,0.05,2468.1,Card
+10356,2026-01-20,P007,Planner,Stationery,Mumbai,Amazon,Returning,5,349,0.1,1570.5,COD
+10357,2026-06-19,P003,USB-C Hub,Electronics,Pune,Flipkart,New,4,1499,0,5996,COD
+10358,2026-05-19,P010,Storage Box,Home,Hyderabad,Website,New,3,899,0.2,2157.6,Net Banking
+10359,2026-05-02,P001,Wireless Mouse,Electronics,Bengaluru,Amazon,Returning,2,799,0.05,1518.1,Net Banking
+10360,2026-01-08,P007,Planner,Stationery,Delhi,Amazon,Returning,1,349,0.15,296.65,Net Banking
+10361,2026-03-19,P005,Notebook,Stationery,Mumbai,Flipkart,New,4,249,0.2,796.8,Net Banking
+10362,2026-04-21,P009,Lunch Box,Home,Mumbai,Flipkart,Returning,2,699,0,1398,Net Banking
+10363,2026-01-16,P004,Bluetooth Speaker,Electronics,Hyderabad,Amazon,Returning,4,1899,0.05,7216.2,Net Banking
+10364,2026-06-29,P007,Planner,Stationery,Chennai,Flipkart,New,1,349,0.15,296.65,Net Banking
+10365,2026-03-27,P005,Notebook,Stationery,Bengaluru,Amazon,Returning,3,249,0.1,672.3,Net Banking
+10366,2026-05-02,P011,Backpack,Bags,Mumbai,Amazon,New,1,1299,0.05,1234.05,Net Banking
+10367,2026-06-21,P007,Planner,Stationery,Bengaluru,Amazon,Returning,2,349,0.05,663.1,Net Banking
+10368,2026-01-25,P009,Lunch Box,Home,Kolkata,Flipkart,New,4,699,0,2796,Card
+10369,2026-01-26,P008,Water Bottle,Home,Pune,Amazon,New,2,599,0,1198,COD
+10370,2026-05-28,P002,Mechanical Keyboard,Electronics,Bengaluru,Amazon,Returning,2,2499,0.05,4748.1,UPI
+10371,2026-04-30,P009,Lunch Box,Home,Pune,Flipkart,New,3,699,0.1,1887.3,UPI
+10372,2026-04-27,P004,Bluetooth Speaker,Electronics,Pune,Website,New,2,1899,0.15,3228.3,Net Banking
+10373,2026-06-25,P003,USB-C Hub,Electronics,Chennai,Flipkart,Returning,2,1499,0.1,2698.2,COD
+10374,2026-01-29,P008,Water Bottle,Home,Hyderabad,Flipkart,Returning,1,599,0.15,509.15,UPI
+10375,2026-01-14,P002,Mechanical Keyboard,Electronics,Mumbai,Amazon,New,1,2499,0.05,2374.05,Net Banking
+10376,2026-06-02,P008,Water Bottle,Home,Chennai,Amazon,Returning,1,599,0.15,509.15,Net Banking
+10377,2026-06-06,P008,Water Bottle,Home,Delhi,Flipkart,Returning,1,599,0.15,509.15,Card
+10378,2026-01-19,P007,Planner,Stationery,Kolkata,Website,Returning,1,349,0.2,279.2,UPI
+10379,2026-06-08,P010,Storage Box,Home,Delhi,Flipkart,Returning,1,899,0.15,764.15,COD
+10380,2026-06-06,P007,Planner,Stationery,Pune,Amazon,New,3,349,0.05,994.65,UPI
+10381,2026-03-06,P008,Water Bottle,Home,Pune,Flipkart,New,1,599,0.2,479.2,Net Banking
+10382,2026-05-21,P003,USB-C Hub,Electronics,Pune,Amazon,New,2,1499,0.2,2398.4,COD
+10383,2026-02-25,P010,Storage Box,Home,Kolkata,Amazon,Returning,3,899,0.15,2292.45,UPI
+10384,2026-02-08,P006,Desk Organizer,Stationery,Mumbai,Website,Returning,1,399,0.2,319.2,Net Banking
+10385,2026-03-04,P009,Lunch Box,Home,Hyderabad,Amazon,New,4,699,0.1,2516.4,UPI
+10386,2026-03-16,P008,Water Bottle,Home,Mumbai,Website,New,1,599,0.15,509.15,Net Banking
+10387,2026-03-28,P001,Wireless Mouse,Electronics,Chennai,Flipkart,Returning,1,799,0.2,639.2,UPI
+10388,2026-04-12,P003,USB-C Hub,Electronics,Mumbai,Flipkart,New,4,1499,0.05,5696.2,COD
+10389,2026-05-26,P003,USB-C Hub,Electronics,Kolkata,Flipkart,New,1,1499,0.15,1274.15,Net Banking
+10390,2026-05-22,P009,Lunch Box,Home,Pune,Flipkart,Returning,3,699,0.1,1887.3,Card
+10391,2026-05-21,P011,Backpack,Bags,Chennai,Amazon,New,3,1299,0.1,3507.3,Card
+10392,2026-02-12,P011,Backpack,Bags,Chennai,Amazon,New,1,1299,0,1299,COD
+10393,2026-01-22,P010,Storage Box,Home,Pune,Website,Returning,2,899,0,1798,Card
+10394,2026-05-22,P002,Mechanical Keyboard,Electronics,Kolkata,Website,Returning,3,2499,0.05,7122.15,Card
+10395,2026-06-03,P010,Storage Box,Home,Delhi,Website,Returning,3,899,0.15,2292.45,Card
+10396,2026-01-20,P001,Wireless Mouse,Electronics,Bengaluru,Website,Returning,1,799,0,799,Card
+10397,2026-03-14,P008,Water Bottle,Home,Hyderabad,Website,New,2,599,0.1,1078.2,COD
+10398,2026-01-12,P003,USB-C Hub,Electronics,Mumbai,Flipkart,Returning,3,1499,0.2,3597.6,COD
+10399,2026-04-26,P005,Notebook,Stationery,Delhi,Website,New,2,249,0.15,423.3,UPI
+10400,2026-01-04,P009,Lunch Box,Home,Hyderabad,Website,New,1,699,0.05,664.05,Card
+10401,2026-01-16,P007,Planner,Stationery,Mumbai,Amazon,New,2,349,0.1,628.2,Card
+10402,2026-03-02,P008,Water Bottle,Home,Kolkata,Flipkart,Returning,3,599,0.05,1707.15,Card
+10403,2026-01-10,P012,Laptop Sleeve,Bags,Hyderabad,Website,Returning,1,999,0.05,949.05,UPI
+10404,2026-05-16,P009,Lunch Box,Home,Kolkata,Website,New,1,699,0.1,629.1,Net Banking
+10405,2026-04-12,P001,Wireless Mouse,Electronics,Hyderabad,Website,New,1,799,0,799,UPI
+10406,2026-06-27,P007,Planner,Stationery,Bengaluru,Website,New,2,349,0.15,593.3,COD
+10407,2026-03-27,P010,Storage Box,Home,Chennai,Website,New,2,899,0.05,1708.1,COD
+10408,2026-01-06,P008,Water Bottle,Home,Bengaluru,Amazon,Returning,2,599,0,1198,COD
+10409,2026-04-25,P007,Planner,Stationery,Pune,Flipkart,New,1,349,0.15,296.65,COD
+10410,2026-05-27,P002,Mechanical Keyboard,Electronics,Bengaluru,Website,Returning,1,2499,0.2,1999.2,Net Banking
+10411,2026-06-18,P003,USB-C Hub,Electronics,Kolkata,Amazon,New,1,1499,0.05,1424.05,Card
+10412,2026-05-02,P002,Mechanical Keyboard,Electronics,Hyderabad,Flipkart,New,2,2499,0.05,4748.1,COD
+10413,2026-01-28,P001,Wireless Mouse,Electronics,Delhi,Amazon,New,4,799,0.05,3036.2,COD
+10414,2026-03-19,P003,USB-C Hub,Electronics,Hyderabad,Website,New,5,1499,0.1,6745.5,COD
+10415,2026-05-01,P012,Laptop Sleeve,Bags,Bengaluru,Flipkart,New,2,999,0,1998,COD
+10416,2026-04-26,P012,Laptop Sleeve,Bags,Delhi,Amazon,New,3,999,0.2,2397.6,COD
+10417,2026-02-19,P001,Wireless Mouse,Electronics,Pune,Website,New,2,799,0.1,1438.2,UPI
+10418,2026-01-22,P002,Mechanical Keyboard,Electronics,Chennai,Website,Returning,2,2499,0.15,4248.3,COD
+10419,2026-01-09,P002,Mechanical Keyboard,Electronics,Mumbai,Website,New,3,2499,0.15,6372.45,Net Banking
+10420,2026-01-29,P002,Mechanical Keyboard,Electronics,Kolkata,Flipkart,New,3,2499,0,7497,Net Banking
+10421,2026-05-21,P005,Notebook,Stationery,Delhi,Flipkart,Returning,1,249,0.1,224.1,UPI
+10422,2026-06-09,P006,Desk Organizer,Stationery,Kolkata,Website,Returning,2,399,0.2,638.4,UPI
+10423,2026-06-08,P009,Lunch Box,Home,Kolkata,Amazon,New,1,699,0.2,559.2,COD
+10424,2026-06-09,P002,Mechanical Keyboard,Electronics,Delhi,Website,Returning,3,2499,0,7497,UPI
+10425,2026-01-18,P005,Notebook,Stationery,Delhi,Flipkart,New,2,249,0.1,448.2,UPI
+10426,2026-03-16,P001,Wireless Mouse,Electronics,Chennai,Flipkart,New,3,799,0.1,2157.3,UPI
+10427,2026-03-30,P011,Backpack,Bags,Chennai,Website,New,3,1299,0.1,3507.3,UPI
+10428,2026-05-30,P007,Planner,Stationery,Bengaluru,Website,Returning,1,349,0,349,Net Banking
+10429,2026-05-15,P005,Notebook,Stationery,Pune,Website,Returning,1,249,0.05,236.55,Net Banking
+10430,2026-03-15,P002,Mechanical Keyboard,Electronics,Delhi,Amazon,Returning,2,2499,0.1,4498.2,UPI
+10431,2026-03-27,P004,Bluetooth Speaker,Electronics,Mumbai,Website,New,1,1899,0.1,1709.1,UPI
+10432,2026-01-29,P002,Mechanical Keyboard,Electronics,Pune,Website,New,1,2499,0.15,2124.15,Net Banking
+10433,2026-01-04,P012,Laptop Sleeve,Bags,Pune,Flipkart,New,3,999,0,2997,Net Banking
+10434,2026-06-04,P002,Mechanical Keyboard,Electronics,Hyderabad,Amazon,New,1,2499,0.15,2124.15,Net Banking
+10435,2026-02-13,P003,USB-C Hub,Electronics,Kolkata,Flipkart,Returning,1,1499,0.1,1349.1,UPI
+10436,2026-03-13,P006,Desk Organizer,Stationery,Chennai,Website,New,1,399,0.05,379.05,UPI
+10437,2026-02-20,P010,Storage Box,Home,Chennai,Flipkart,New,4,899,0,3596,Net Banking
+10438,2026-03-10,P012,Laptop Sleeve,Bags,Bengaluru,Flipkart,Returning,1,999,0.2,799.2,COD
+10439,2026-06-11,P004,Bluetooth Speaker,Electronics,Kolkata,Amazon,New,2,1899,0.15,3228.3,Card
+10440,2026-02-15,P005,Notebook,Stationery,Chennai,Amazon,Returning,2,249,0.15,423.3,Net Banking
+10441,2026-05-27,P010,Storage Box,Home,Mumbai,Flipkart,Returning,2,899,0,1798,Net Banking
+10442,2026-03-17,P004,Bluetooth Speaker,Electronics,Chennai,Website,Returning,4,1899,0,7596,Net Banking
+10443,2026-02-02,P012,Laptop Sleeve,Bags,Pune,Amazon,New,3,999,0.15,2547.45,UPI
+10444,2026-01-09,P009,Lunch Box,Home,Pune,Amazon,Returning,1,699,0.05,664.05,Card
+10445,2026-03-26,P003,USB-C Hub,Electronics,Pune,Website,Returning,2,1499,0.15,2548.3,Net Banking
+10446,2026-04-24,P004,Bluetooth Speaker,Electronics,Pune,Website,Returning,4,1899,0.1,6836.4,UPI
+10447,2026-03-18,P012,Laptop Sleeve,Bags,Pune,Flipkart,Returning,1,999,0,999,COD
+10448,2026-06-29,P012,Laptop Sleeve,Bags,Chennai,Amazon,New,1,999,0.05,949.05,Net Banking
+10449,2026-03-27,P002,Mechanical Keyboard,Electronics,Chennai,Website,Returning,1,2499,0.2,1999.2,Net Banking
+10450,2026-06-10,P012,Laptop Sleeve,Bags,Hyderabad,Amazon,New,2,999,0,1998,COD
+10451,2026-04-05,P005,Notebook,Stationery,Chennai,Amazon,Returning,2,249,0.05,473.1,Net Banking
+10452,2026-02-02,P002,Mechanical Keyboard,Electronics,Bengaluru,Amazon,New,1,2499,0.1,2249.1,Net Banking
+10453,2026-04-28,P007,Planner,Stationery,Pune,Flipkart,New,3,349,0,1047,Net Banking
+10454,2026-03-26,P002,Mechanical Keyboard,Electronics,Hyderabad,Website,Returning,3,2499,0,7497,Net Banking
+10455,2026-04-02,P004,Bluetooth Speaker,Electronics,Delhi,Website,New,2,1899,0.1,3418.2,Net Banking
+10456,2026-04-19,P009,Lunch Box,Home,Chennai,Website,Returning,1,699,0.2,559.2,Card
+10457,2026-05-08,P006,Desk Organizer,Stationery,Mumbai,Website,New,3,399,0.1,1077.3,COD
+10458,2026-05-31,P007,Planner,Stationery,Hyderabad,Website,Returning,3,349,0,1047,Card
+10459,2026-06-29,P010,Storage Box,Home,Hyderabad,Website,Returning,2,899,0,1798,COD
+10460,2026-06-12,P008,Water Bottle,Home,Pune,Website,Returning,1,599,0,599,UPI
+10461,2026-05-20,P009,Lunch Box,Home,Pune,Amazon,New,1,699,0.2,559.2,Card
+10462,2026-05-16,P006,Desk Organizer,Stationery,Pune,Flipkart,New,4,399,0.2,1276.8,Card
+10463,2026-02-05,P007,Planner,Stationery,Bengaluru,Website,Returning,2,349,0.05,663.1,UPI
+10464,2026-06-19,P002,Mechanical Keyboard,Electronics,Chennai,Website,Returning,2,2499,0,4998,Net Banking
+10465,2026-03-31,P003,USB-C Hub,Electronics,Hyderabad,Website,Returning,1,1499,0.15,1274.15,COD
+10466,2026-04-18,P002,Mechanical Keyboard,Electronics,Chennai,Flipkart,Returning,1,2499,0.05,2374.05,Net Banking
+10467,2026-03-28,P005,Notebook,Stationery,Hyderabad,Website,Returning,3,249,0.15,634.95,COD
+10468,2026-03-13,P009,Lunch Box,Home,Mumbai,Amazon,New,2,699,0.2,1118.4,Card
+10469,2026-02-26,P011,Backpack,Bags,Bengaluru,Amazon,New,3,1299,0.15,3312.45,COD
+10470,2026-05-15,P010,Storage Box,Home,Pune,Flipkart,Returning,2,899,0.15,1528.3,UPI
+10471,2026-04-27,P002,Mechanical Keyboard,Electronics,Chennai,Amazon,New,1,2499,0.05,2374.05,Net Banking
+10472,2026-05-20,P007,Planner,Stationery,Chennai,Flipkart,New,1,349,0.15,296.65,UPI
+10473,2026-04-19,P005,Notebook,Stationery,Chennai,Amazon,Returning,1,249,0.05,236.55,COD
+10474,2026-05-11,P006,Desk Organizer,Stationery,Bengaluru,Flipkart,New,1,399,0.2,319.2,Card
+10475,2026-01-08,P007,Planner,Stationery,Delhi,Amazon,New,2,349,0,698,UPI
+10476,2026-01-07,P001,Wireless Mouse,Electronics,Kolkata,Amazon,New,1,799,0.05,759.05,UPI
+10477,2026-04-30,P006,Desk Organizer,Stationery,Chennai,Website,New,3,399,0.1,1077.3,UPI
+10478,2026-06-17,P010,Storage Box,Home,Bengaluru,Website,New,1,899,0.1,809.1,COD
+10479,2026-01-13,P006,Desk Organizer,Stationery,Pune,Amazon,Returning,2,399,0.1,718.2,UPI
+10480,2026-05-05,P002,Mechanical Keyboard,Electronics,Pune,Amazon,Returning,4,2499,0.15,8496.6,Card
+10481,2026-01-28,P009,Lunch Box,Home,Hyderabad,Flipkart,New,3,699,0.1,1887.3,COD
+10482,2026-03-24,P004,Bluetooth Speaker,Electronics,Pune,Amazon,Returning,4,1899,0.05,7216.2,UPI
+10483,2026-06-10,P003,USB-C Hub,Electronics,Mumbai,Flipkart,Returning,1,1499,0,1499,UPI
+10484,2026-04-05,P006,Desk Organizer,Stationery,Delhi,Website,New,1,399,0.2,319.2,COD
+10485,2026-02-12,P011,Backpack,Bags,Delhi,Amazon,New,1,1299,0.15,1104.15,UPI
+10486,2026-02-01,P003,USB-C Hub,Electronics,Mumbai,Flipkart,Returning,1,1499,0.1,1349.1,COD
+10487,2026-05-09,P007,Planner,Stationery,Hyderabad,Amazon,Returning,3,349,0,1047,UPI
+10488,2026-05-23,P012,Laptop Sleeve,Bags,Pune,Website,Returning,4,999,0.2,3196.8,COD
+10489,2026-06-05,P007,Planner,Stationery,Hyderabad,Website,Returning,2,349,0,698,COD
+10490,2026-05-12,P010,Storage Box,Home,Mumbai,Flipkart,Returning,2,899,0.2,1438.4,UPI
+10491,2026-01-11,P001,Wireless Mouse,Electronics,Mumbai,Amazon,Returning,3,799,0.1,2157.3,COD
+10492,2026-05-20,P005,Notebook,Stationery,Bengaluru,Flipkart,Returning,4,249,0.15,846.6,Net Banking
+10493,2026-02-20,P005,Notebook,Stationery,Hyderabad,Amazon,Returning,2,249,0.05,473.1,Card
+10494,2026-05-21,P002,Mechanical Keyboard,Electronics,Mumbai,Website,Returning,3,2499,0.2,5997.6,Net Banking
+10495,2026-04-14,P011,Backpack,Bags,Bengaluru,Amazon,New,2,1299,0.15,2208.3,UPI
+10496,2026-03-08,P009,Lunch Box,Home,Chennai,Website,Returning,2,699,0,1398,UPI
+10497,2026-04-04,P008,Water Bottle,Home,Chennai,Flipkart,New,1,599,0.2,479.2,Card
+10498,2026-02-16,P008,Water Bottle,Home,Delhi,Website,Returning,1,599,0.2,479.2,UPI
+10499,2026-06-07,P001,Wireless Mouse,Electronics,Mumbai,Website,New,1,799,0.05,759.05,Net Banking
+10500,2026-02-11,P005,Notebook,Stationery,Delhi,Flipkart,Returning,3,249,0.05,709.65,Net Banking
